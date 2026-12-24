@@ -1,0 +1,13 @@
+diff --git a/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java b/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java
+index c7fe24e..8f19c3d 100644
+--- a/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java
++++ b/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java
+@@ -90,7 +90,7 @@ public class TrackAdminController {
+       }
+       yaml = file.toYaml();
+     } catch (InvalidTrackFile e) {
+-      return ResponseEntity.badRequest().body(new ImportError(e.code()));
++      throw new IllegalStateException(e);
+     }
+     // The file name is plain ASCII (see fileName), so it needs no encoding.
+     var disposition = ContentDisposition.attachment().filename(fileName(file.title())).build();

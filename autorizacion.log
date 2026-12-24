@@ -1,0 +1,380 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< org.owasp.webgoat:webgoat >----------------------
+[INFO] Building WebGoat 2026.6-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.7.0:enforce (restrict-log4j-versions) @ webgoat ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ webgoat ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 937 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- build-helper:3.6.2:reserve-network-port (reserve-container-port) @ webgoat ---
+[INFO] Reserved port 46663 for webgoat.port
+[INFO] Reserved port 46057 for webwolf.port
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ webgoat ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 452 source files with javac [debug parameters release 25] to target/classes
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/webwolf/jwt/JWTToken.java:[48,19] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/mailbox/Email.java:[32,37] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[41,10] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[41,10] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[41,10] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[41,10] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[41,10] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[42,16] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[50,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[50,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[50,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[50,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[50,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[54,20] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[54,20] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[54,20] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[54,20] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[54,20] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[33,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[33,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[33,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[33,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[33,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[40,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[40,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[40,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[40,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[40,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[102,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[30,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[30,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[30,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[30,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[30,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[33,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[33,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[33,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[33,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[33,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[28,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[28,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[28,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[28,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[28,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[31,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[31,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[31,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[31,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[31,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[INFO] /home/runner/work/WebGoat/WebGoat/src/main/java/org/dummy/insecure/framework/VulnerableTaskHolder.java: Some input files use or override a deprecated API.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/main/java/org/dummy/insecure/framework/VulnerableTaskHolder.java: Recompile with -Xlint:deprecation for details.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/audienceconfusion/ResourceServers.java: Some input files use unchecked or unsafe operations.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/audienceconfusion/ResourceServers.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- build-helper:3.6.2:add-test-source (add-integration-test-source-as-test-sources) @ webgoat ---
+[INFO] Test Source directory: /home/runner/work/WebGoat/WebGoat/src/it/java added.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ webgoat ---
+[INFO] Copying 6 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ webgoat ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 264 source files with javac [debug parameters release 25] to target/test-classes
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7Test.java:[28,24] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7Test.java:[28,24] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7Test.java:[28,24] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7Test.java:[28,24] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7Test.java:[28,24] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[INFO] /home/runner/work/WebGoat/WebGoat/src/it/java/org/owasp/webgoat/playwright/webgoat/ShellUITest.java: Some input files use or override a deprecated API.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/it/java/org/owasp/webgoat/playwright/webgoat/ShellUITest.java: Recompile with -Xlint:deprecation for details.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpointTest.java: Some input files use unchecked or unsafe operations.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpointTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.7.0:test (default-test) @ webgoat ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.owasp.webgoat.container.tracks.TrackExportNegativeTest
+[main] INFO  o.o.w.c.t.TrackExportNegativeTest - Starting TrackExportNegativeTest using Java 25.0.5.1 with PID 2569 (started by runner in /home/runner/work/WebGoat/WebGoat) 
+[main] INFO  o.o.w.c.t.TrackExportNegativeTest - No active profile set, falling back to 1 default profile: "default" 
+[main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode. 
+[main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 32 ms. Found 5 JPA repository interfaces. 
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/home/runner/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[main] INFO  o.s.b.t.TomcatWebServer - Tomcat initialized with port 0 (http) 
+2026-12-24T23:49:40.757Z  INFO 2569 --- [WebGoat] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+[main] INFO  o.a.c.c.StandardService - Starting service [Tomcat] 
+2026-12-24T23:49:40.759Z  INFO 2569 --- [WebGoat] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+[main] INFO  o.a.c.c.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27] 
+[main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2102 ms 
+2026-12-24T23:49:41.045Z  INFO 2569 --- [WebGoat] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+[main] INFO  o.h.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default] 
+2026-12-24T23:49:41.084Z  INFO 2569 --- [WebGoat] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+[main] INFO  o.h.orm.core - HHH000001: Hibernate ORM core version 7.4.15.Final 
+[main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer 
+2026-12-24T23:49:41.507Z  WARN 2569 --- [WebGoat] [           main] org.hibernate.orm.deprecation            : HHH90000025: HSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[main] WARN  o.h.o.deprecation - HHH90000025: HSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default) 
+2026-12-24T23:49:41.517Z  INFO 2569 --- [WebGoat] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:hsqldb:mem:test]
+	Database driver: HSQL Database Engine Driver
+	Database dialect: HSQLDialect
+	Database version: 2.7.3
+	Default catalog/schema: PUBLIC/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[main] INFO  o.h.o.c.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:hsqldb:mem:test]
+	Database driver: HSQL Database Engine Driver
+	Database dialect: HSQLDialect
+	Database version: 2.7.3
+	Default catalog/schema: PUBLIC/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown 
+2026-12-24T23:49:42.247Z  INFO 2569 --- [WebGoat] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[main] INFO  o.h.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) 
+[main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default' 
+[main] INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used. 
+2026-12-24T23:49:42.804Z  INFO 2569 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:49:42.851Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.database.base.Schema   : Creating schema "container" ...
+[main] INFO  o.f.c.i.d.b.Schema - Creating schema "container" ... 
+2026-12-24T23:49:42.863Z  INFO 2569 --- [WebGoat] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "container"."flyway_schema_history" ...
+[main] INFO  o.f.c.i.s.JdbcTableSchemaHistory - Creating Schema History table "container"."flyway_schema_history" ... 
+2026-12-24T23:49:42.898Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "container": null
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "container": null 
+2026-12-24T23:49:42.911Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "1 - init"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "1 - init" 
+2026-12-24T23:49:42.924Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "2 - email read flag"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "2 - email read flag" 
+2026-12-24T23:49:42.933Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "3 - allow shared assignments"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "3 - allow shared assignments" 
+2026-12-24T23:49:42.938Z  WARN 2569 --- [WebGoat] [           main] o.f.c.i.p.ErrorOverridesSupportStub      : DB: no data (SQL State: 02000 - Error Code: -1100)
+[main] WARN  o.f.c.i.p.ErrorOverridesSupportStub - DB: no data (SQL State: 02000 - Error Code: -1100) 
+2026-12-24T23:49:42.947Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "4 - challenge8 assignment path"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "4 - challenge8 assignment path" 
+2026-12-24T23:49:42.948Z  WARN 2569 --- [WebGoat] [           main] o.f.c.i.p.ErrorOverridesSupportStub      : DB: no data (SQL State: 02000 - Error Code: -1100)
+[main] WARN  o.f.c.i.p.ErrorOverridesSupportStub - DB: no data (SQL State: 02000 - Error Code: -1100) 
+2026-12-24T23:49:42.955Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "5 - user track"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "5 - user track" 
+2026-12-24T23:49:42.964Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "6 - imported track"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "6 - imported track" 
+2026-12-24T23:49:42.980Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "container", now at version v6 (execution time 00:00.024s)
+[main] INFO  o.f.c.i.c.DbMigrate - Successfully applied 6 migrations to schema "container", now at version v6 (execution time 00:00.024s) 
+[main] INFO  o.o.w.l.l.LogBleedingTask - Password for Admin: MTQ2MzcxYTEtNGI5Mi00NmM4LTllMGQtM2QzYzA1MDUxY2Q3 
+[main] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR 
+[main] WARN  o.s.b.t.a.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false) 
+[main] INFO  o.s.b.a.e.w.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator' 
+[main] INFO  o.s.b.t.TomcatWebServer - Tomcat started on port 44107 (http) with context path '/WebGoat' 
+[main] INFO  o.o.w.c.t.TrackExportNegativeTest - Started TrackExportNegativeTest in 8.973 seconds (process running for 9.922) 
+[main] INFO  o.o.w.c.u.DefaultUserInitializer - Created default admin account 'webgoat-admin' with role WEBGOAT_ADMIN. 
+2026-12-24T23:49:47.345Z  INFO 2569 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:49:47.379Z  INFO 2569 --- [WebGoat] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "webgoat-user"."flyway_schema_history" does not exist yet
+[main] INFO  o.f.c.i.s.JdbcTableSchemaHistory - Schema history table "webgoat-user"."flyway_schema_history" does not exist yet 
+2026-12-24T23:49:47.381Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 13 migrations (execution time 00:00.010s)
+[main] INFO  o.f.c.i.c.DbValidate - Successfully validated 13 migrations (execution time 00:00.010s) 
+2026-12-24T23:49:47.384Z  INFO 2569 --- [WebGoat] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "webgoat-user"."flyway_schema_history" ...
+[main] INFO  o.f.c.i.s.JdbcTableSchemaHistory - Creating Schema History table "webgoat-user"."flyway_schema_history" ... 
+2026-12-24T23:49:47.390Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "webgoat-user": << Empty Schema >>
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "webgoat-user": << Empty Schema >> 
+2026-12-24T23:49:47.394Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2018.09.26.1 - users"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2018.09.26.1 - users" 
+2026-12-24T23:49:47.399Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.25.1 - jwt"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.25.1 - jwt" 
+2026-12-24T23:49:47.405Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.1 - servers"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.1 - servers" 
+2026-12-24T23:49:47.413Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.2 - users"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.2 - users" 
+2026-12-24T23:49:47.420Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.3 - salaries"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.3 - salaries" 
+2026-12-24T23:49:47.425Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.4 - tan"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.4 - tan" 
+2026-12-24T23:49:47.430Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.5 - challenge assignment"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.5 - challenge assignment" 
+2026-12-24T23:49:47.436Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.6 - user system data"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.6 - user system data" 
+2026-12-24T23:49:47.442Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.7 - employees"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.7 - employees" 
+2026-12-24T23:49:47.447Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.11.10.1 - introduction"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.11.10.1 - introduction" 
+2026-12-24T23:49:47.452Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2021.03.13.8 - grant"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2021.03.13.8 - grant" 
+2026-12-24T23:49:47.458Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2021.11.03.1 - ac"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2021.11.03.1 - ac" 
+2026-12-24T23:49:47.463Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2026.12.08.1 - blind articles"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2026.12.08.1 - blind articles" 
+2026-12-24T23:49:47.468Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 13 migrations to schema "webgoat-user", now at version v2026.12.08.1 (execution time 00:00.013s)
+[main] INFO  o.f.c.i.c.DbMigrate - Successfully applied 13 migrations to schema "webgoat-user", now at version v2026.12.08.1 (execution time 00:00.013s) 
+[main] INFO  o.o.w.c.u.DefaultUserInitializer - Created default regular user account 'webgoat-user' and provisioned lessons. 
+[main] ERROR o.s.b.c.p.m.PropertiesMigrationListener - 
+The use of configuration keys that are no longer supported was found in the environment:
+
+Property source 'class path resource [application-webgoat.properties]':
+	Key: server.forward-headers-strategy
+		Reason: Replacement key 'server.request.header.forwarded.strategy' uses an incompatible target type
+
+
+Please refer to the release notes or reference guide for potential alternatives.
+ 
+2026-12-24T23:49:47.526Z  INFO 2569 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:49:47.550Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.database.base.Schema   : Creating schema "test" ...
+[main] INFO  o.f.c.i.d.b.Schema - Creating schema "test" ... 
+2026-12-24T23:49:47.552Z  INFO 2569 --- [WebGoat] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "test"."flyway_schema_history" ...
+[main] INFO  o.f.c.i.s.JdbcTableSchemaHistory - Creating Schema History table "test"."flyway_schema_history" ... 
+2026-12-24T23:49:47.558Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "test": null
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "test": null 
+2026-12-24T23:49:47.560Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2018.09.26.1 - users"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2018.09.26.1 - users" 
+2026-12-24T23:49:47.565Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.25.1 - jwt"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.25.1 - jwt" 
+2026-12-24T23:49:47.570Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.1 - servers"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.1 - servers" 
+2026-12-24T23:49:47.580Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.2 - users"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.2 - users" 
+2026-12-24T23:49:47.586Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.3 - salaries"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.3 - salaries" 
+2026-12-24T23:49:47.591Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.4 - tan"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.4 - tan" 
+2026-12-24T23:49:47.595Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.5 - challenge assignment"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.5 - challenge assignment" 
+2026-12-24T23:49:47.598Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.6 - user system data"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.6 - user system data" 
+2026-12-24T23:49:47.602Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.7 - employees"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.7 - employees" 
+2026-12-24T23:49:47.606Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.11.10.1 - introduction"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.11.10.1 - introduction" 
+2026-12-24T23:49:47.610Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2021.03.13.8 - grant"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2021.03.13.8 - grant" 
+2026-12-24T23:49:47.614Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2021.11.03.1 - ac"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2021.11.03.1 - ac" 
+2026-12-24T23:49:47.618Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2026.12.08.1 - blind articles"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2026.12.08.1 - blind articles" 
+2026-12-24T23:49:47.621Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 13 migrations to schema "test", now at version v2026.12.08.1 (execution time 00:00.011s)
+[main] INFO  o.f.c.i.c.DbMigrate - Successfully applied 13 migrations to schema "test", now at version v2026.12.08.1 (execution time 00:00.011s) 
+2026-12-24T23:49:47.629Z  INFO 2569 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:49:47.642Z  INFO 2569 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:49:47.755Z  INFO 2569 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:49:47.785Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 14 migrations (execution time 00:00.007s)
+[main] INFO  o.f.c.i.c.DbValidate - Successfully validated 14 migrations (execution time 00:00.007s) 
+2026-12-24T23:49:47.787Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "test": 2026.12.08.1
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "test": 2026.12.08.1 
+2026-12-24T23:49:47.787Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Schema "test" is up to date. No migration necessary.
+[main] INFO  o.f.c.i.c.DbMigrate - Schema "test" is up to date. No migration necessary. 
+2026-12-24T23:49:47.790Z  INFO 2569 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:49:47.793Z  INFO 2569 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:49:47.850Z  INFO 2569 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:49:47.877Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 14 migrations (execution time 00:00.006s)
+[main] INFO  o.f.c.i.c.DbValidate - Successfully validated 14 migrations (execution time 00:00.006s) 
+2026-12-24T23:49:47.879Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "test": 2026.12.08.1
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "test": 2026.12.08.1 
+2026-12-24T23:49:47.880Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Schema "test" is up to date. No migration necessary.
+[main] INFO  o.f.c.i.c.DbMigrate - Schema "test" is up to date. No migration necessary. 
+2026-12-24T23:49:47.883Z  INFO 2569 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:49:47.885Z  INFO 2569 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms 
+2026-12-24T23:49:47.910Z  INFO 2569 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:49:47.953Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 14 migrations (execution time 00:00.024s)
+[main] INFO  o.f.c.i.c.DbValidate - Successfully validated 14 migrations (execution time 00:00.024s) 
+2026-12-24T23:49:47.955Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "test": 2026.12.08.1
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "test": 2026.12.08.1 
+2026-12-24T23:49:47.955Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Schema "test" is up to date. No migration necessary.
+[main] INFO  o.f.c.i.c.DbMigrate - Schema "test" is up to date. No migration necessary. 
+2026-12-24T23:49:47.962Z  INFO 2569 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 5 ms 
+2026-12-24T23:49:47.968Z  INFO 2569 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms 
+2026-12-24T23:49:48.002Z  INFO 2569 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:49:48.025Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 14 migrations (execution time 00:00.005s)
+[main] INFO  o.f.c.i.c.DbValidate - Successfully validated 14 migrations (execution time 00:00.005s) 
+2026-12-24T23:49:48.027Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "test": 2026.12.08.1
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "test": 2026.12.08.1 
+2026-12-24T23:49:48.028Z  INFO 2569 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Schema "test" is up to date. No migration necessary.
+[main] INFO  o.f.c.i.c.DbMigrate - Schema "test" is up to date. No migration necessary. 
+2026-12-24T23:49:48.031Z  INFO 2569 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:49:48.033Z  INFO 2569 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+[ERROR] Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 10.13 s <<< FAILURE! -- in org.owasp.webgoat.container.tracks.TrackExportNegativeTest
+[ERROR] org.owasp.webgoat.container.tracks.TrackExportNegativeTest.regularUserIsForbidden -- Time elapsed: 0.257 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<403> but was:<200>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:62)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:129)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$0(StatusResultMatchers.java:600)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:212)
+	at org.owasp.webgoat.container.tracks.TrackExportNegativeTest.regularUserIsForbidden(TrackExportNegativeTest.java:57)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   TrackExportNegativeTest.regularUserIsForbidden:57 Status expected:<403> but was:<200>
+[INFO] 
+[ERROR] Tests run: 5, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  19.578 s
+[INFO] Finished at: 2026-12-24T23:49:48Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.7.0:test (default-test) on project webgoat: There are test failures.
+[ERROR] 
+[ERROR] See /home/runner/work/WebGoat/WebGoat/target/surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

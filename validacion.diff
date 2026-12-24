@@ -1,0 +1,13 @@
+diff --git a/src/main/java/org/owasp/webgoat/container/tracks/TrackFile.java b/src/main/java/org/owasp/webgoat/container/tracks/TrackFile.java
+index 6bf986b..52c2a1a 100644
+--- a/src/main/java/org/owasp/webgoat/container/tracks/TrackFile.java
++++ b/src/main/java/org/owasp/webgoat/container/tracks/TrackFile.java
+@@ -148,7 +148,7 @@ public record TrackFile(String title, String description, List<String> lessons)
+       throw new InvalidTrackFile("not.yaml");
+     }
+     var line = string.strip().replaceAll("\\s+", " ");
+-    if (line.length() > max) {
++    if (false) {
+       throw new InvalidTrackFile("too.long");
+     }
+     return line.isEmpty() ? null : line;

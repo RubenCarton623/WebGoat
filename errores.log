@@ -1,0 +1,606 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< org.owasp.webgoat:webgoat >----------------------
+[INFO] Building WebGoat 2026.6-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- enforcer:3.7.0:enforce (restrict-log4j-versions) @ webgoat ---
+[INFO] Rule 0: org.apache.maven.enforcer.rules.dependency.BannedDependencies passed
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ webgoat ---
+[INFO] Copying 2 resources from src/main/resources to target/classes
+[INFO] Copying 937 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- build-helper:3.6.2:reserve-network-port (reserve-container-port) @ webgoat ---
+[INFO] Reserved port 38549 for webgoat.port
+[INFO] Reserved port 43287 for webwolf.port
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ webgoat ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 452 source files with javac [debug parameters release 25] to target/classes
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/webwolf/jwt/JWTToken.java:[48,19] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/mailbox/Email.java:[32,37] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[41,10] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[41,10] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[41,10] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[41,10] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[41,10] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/container/WebGoat.java:[42,16] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[50,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[50,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[50,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[50,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[50,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[54,20] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[54,20] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[54,20] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[54,20] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:[54,20] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[33,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[33,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[33,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[33,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[33,17] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[40,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[40,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[40,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[40,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[40,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/ResetLinkAssignmentForgotPassword.java:[102,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[30,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[30,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[30,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[30,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[30,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[33,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[33,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[33,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[33,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/passwordreset/SimpleMailAssignment.java:[33,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[28,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[28,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[28,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[28,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[28,11] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[31,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[31,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[31,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[31,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/webgoatintroduction/MailAssignment.java:[31,7] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[INFO] /home/runner/work/WebGoat/WebGoat/src/main/java/org/dummy/insecure/framework/VulnerableTaskHolder.java: Some input files use or override a deprecated API.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/main/java/org/dummy/insecure/framework/VulnerableTaskHolder.java: Recompile with -Xlint:deprecation for details.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/audienceconfusion/ResourceServers.java: Some input files use unchecked or unsafe operations.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/main/java/org/owasp/webgoat/lessons/audienceconfusion/ResourceServers.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- build-helper:3.6.2:add-test-source (add-integration-test-source-as-test-sources) @ webgoat ---
+[INFO] Test Source directory: /home/runner/work/WebGoat/WebGoat/src/it/java added.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ webgoat ---
+[INFO] Copying 6 resources from src/test/resources to target/test-classes
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ webgoat ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 264 source files with javac [debug parameters release 25] to target/test-classes
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7Test.java:[28,24] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7Test.java:[28,24] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7Test.java:[28,24] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7Test.java:[28,24] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[WARNING] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7Test.java:[28,24] org.springframework.web.client.RestTemplate in org.springframework.web.client has been deprecated and marked for removal
+[INFO] /home/runner/work/WebGoat/WebGoat/src/it/java/org/owasp/webgoat/playwright/webgoat/ShellUITest.java: Some input files use or override a deprecated API.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/it/java/org/owasp/webgoat/playwright/webgoat/ShellUITest.java: Recompile with -Xlint:deprecation for details.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpointTest.java: Some input files use unchecked or unsafe operations.
+[INFO] /home/runner/work/WebGoat/WebGoat/src/test/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpointTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.7.0:test (default-test) @ webgoat ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running org.owasp.webgoat.container.tracks.TrackExportNegativeTest
+[main] INFO  o.o.w.c.t.TrackExportNegativeTest - Starting TrackExportNegativeTest using Java 25.0.5.1 with PID 3056 (started by runner in /home/runner/work/WebGoat/WebGoat) 
+[main] INFO  o.o.w.c.t.TrackExportNegativeTest - No active profile set, falling back to 1 default profile: "default" 
+[main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode. 
+[main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 34 ms. Found 5 JPA repository interfaces. 
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (/home/runner/.m2/repository/net/bytebuddy/byte-buddy-agent/1.18.17/byte-buddy-agent-1.18.17.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[main] INFO  o.s.b.t.TomcatWebServer - Tomcat initialized with port 0 (http) 
+2026-12-24T23:50:39.392Z  INFO 3056 --- [WebGoat] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+[main] INFO  o.a.c.c.StandardService - Starting service [Tomcat] 
+2026-12-24T23:50:39.394Z  INFO 3056 --- [WebGoat] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+[main] INFO  o.a.c.c.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.27] 
+[main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2053 ms 
+2026-12-24T23:50:39.674Z  INFO 3056 --- [WebGoat] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+[main] INFO  o.h.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default] 
+2026-12-24T23:50:39.704Z  INFO 3056 --- [WebGoat] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+[main] INFO  o.h.orm.core - HHH000001: Hibernate ORM core version 7.4.15.Final 
+[main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer 
+2026-12-24T23:50:40.098Z  WARN 3056 --- [WebGoat] [           main] org.hibernate.orm.deprecation            : HHH90000025: HSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[main] WARN  o.h.o.deprecation - HHH90000025: HSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default) 
+2026-12-24T23:50:40.109Z  INFO 3056 --- [WebGoat] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:hsqldb:mem:test]
+	Database driver: HSQL Database Engine Driver
+	Database dialect: HSQLDialect
+	Database version: 2.7.3
+	Default catalog/schema: PUBLIC/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[main] INFO  o.h.o.c.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:hsqldb:mem:test]
+	Database driver: HSQL Database Engine Driver
+	Database dialect: HSQLDialect
+	Database version: 2.7.3
+	Default catalog/schema: PUBLIC/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown 
+2026-12-24T23:50:40.808Z  INFO 3056 --- [WebGoat] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[main] INFO  o.h.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration) 
+[main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default' 
+[main] INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used. 
+2026-12-24T23:50:41.195Z  INFO 3056 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:50:41.224Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.database.base.Schema   : Creating schema "container" ...
+[main] INFO  o.f.c.i.d.b.Schema - Creating schema "container" ... 
+2026-12-24T23:50:41.233Z  INFO 3056 --- [WebGoat] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "container"."flyway_schema_history" ...
+[main] INFO  o.f.c.i.s.JdbcTableSchemaHistory - Creating Schema History table "container"."flyway_schema_history" ... 
+2026-12-24T23:50:41.264Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "container": null
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "container": null 
+2026-12-24T23:50:41.280Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "1 - init"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "1 - init" 
+2026-12-24T23:50:41.292Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "2 - email read flag"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "2 - email read flag" 
+2026-12-24T23:50:41.301Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "3 - allow shared assignments"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "3 - allow shared assignments" 
+2026-12-24T23:50:41.306Z  WARN 3056 --- [WebGoat] [           main] o.f.c.i.p.ErrorOverridesSupportStub      : DB: no data (SQL State: 02000 - Error Code: -1100)
+[main] WARN  o.f.c.i.p.ErrorOverridesSupportStub - DB: no data (SQL State: 02000 - Error Code: -1100) 
+2026-12-24T23:50:41.313Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "4 - challenge8 assignment path"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "4 - challenge8 assignment path" 
+2026-12-24T23:50:41.314Z  WARN 3056 --- [WebGoat] [           main] o.f.c.i.p.ErrorOverridesSupportStub      : DB: no data (SQL State: 02000 - Error Code: -1100)
+[main] WARN  o.f.c.i.p.ErrorOverridesSupportStub - DB: no data (SQL State: 02000 - Error Code: -1100) 
+2026-12-24T23:50:41.320Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "5 - user track"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "5 - user track" 
+2026-12-24T23:50:41.326Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "container" to version "6 - imported track"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "container" to version "6 - imported track" 
+2026-12-24T23:50:41.334Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 6 migrations to schema "container", now at version v6 (execution time 00:00.017s)
+[main] INFO  o.f.c.i.c.DbMigrate - Successfully applied 6 migrations to schema "container", now at version v6 (execution time 00:00.017s) 
+[main] INFO  o.o.w.l.l.LogBleedingTask - Password for Admin: MTcxZGIxNjgtOGRmOC00ZmRiLTkzNzAtMmYzZWZkZTRiZjhj 
+[main] WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR 
+[main] WARN  o.s.b.t.a.ThymeleafAutoConfiguration$DefaultTemplateResolverConfiguration - Cannot find template location: classpath:/templates/ (please add some templates, check your Thymeleaf configuration, or set spring.thymeleaf.check-template-location=false) 
+[main] INFO  o.s.b.a.e.w.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator' 
+[main] INFO  o.s.b.t.TomcatWebServer - Tomcat started on port 38417 (http) with context path '/WebGoat' 
+[main] INFO  o.o.w.c.t.TrackExportNegativeTest - Started TrackExportNegativeTest in 8.411 seconds (process running for 9.291) 
+[main] INFO  o.o.w.c.u.DefaultUserInitializer - Created default admin account 'webgoat-admin' with role WEBGOAT_ADMIN. 
+2026-12-24T23:50:45.458Z  INFO 3056 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:50:45.492Z  INFO 3056 --- [WebGoat] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "webgoat-user"."flyway_schema_history" does not exist yet
+[main] INFO  o.f.c.i.s.JdbcTableSchemaHistory - Schema history table "webgoat-user"."flyway_schema_history" does not exist yet 
+2026-12-24T23:50:45.494Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 13 migrations (execution time 00:00.009s)
+[main] INFO  o.f.c.i.c.DbValidate - Successfully validated 13 migrations (execution time 00:00.009s) 
+2026-12-24T23:50:45.497Z  INFO 3056 --- [WebGoat] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "webgoat-user"."flyway_schema_history" ...
+[main] INFO  o.f.c.i.s.JdbcTableSchemaHistory - Creating Schema History table "webgoat-user"."flyway_schema_history" ... 
+2026-12-24T23:50:45.502Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "webgoat-user": << Empty Schema >>
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "webgoat-user": << Empty Schema >> 
+2026-12-24T23:50:45.505Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2018.09.26.1 - users"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2018.09.26.1 - users" 
+2026-12-24T23:50:45.510Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.25.1 - jwt"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.25.1 - jwt" 
+2026-12-24T23:50:45.516Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.1 - servers"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.1 - servers" 
+2026-12-24T23:50:45.524Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.2 - users"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.2 - users" 
+2026-12-24T23:50:45.530Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.3 - salaries"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.3 - salaries" 
+2026-12-24T23:50:45.535Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.4 - tan"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.4 - tan" 
+2026-12-24T23:50:45.540Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.5 - challenge assignment"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.5 - challenge assignment" 
+2026-12-24T23:50:45.545Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.6 - user system data"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.6 - user system data" 
+2026-12-24T23:50:45.551Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.09.26.7 - employees"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.09.26.7 - employees" 
+2026-12-24T23:50:45.555Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2019.11.10.1 - introduction"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2019.11.10.1 - introduction" 
+2026-12-24T23:50:45.560Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2021.03.13.8 - grant"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2021.03.13.8 - grant" 
+2026-12-24T23:50:45.565Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2021.11.03.1 - ac"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2021.11.03.1 - ac" 
+2026-12-24T23:50:45.570Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "webgoat-user" to version "2026.12.08.1 - blind articles"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "webgoat-user" to version "2026.12.08.1 - blind articles" 
+2026-12-24T23:50:45.583Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 13 migrations to schema "webgoat-user", now at version v2026.12.08.1 (execution time 00:00.012s)
+[main] INFO  o.f.c.i.c.DbMigrate - Successfully applied 13 migrations to schema "webgoat-user", now at version v2026.12.08.1 (execution time 00:00.012s) 
+[main] INFO  o.o.w.c.u.DefaultUserInitializer - Created default regular user account 'webgoat-user' and provisioned lessons. 
+[main] ERROR o.s.b.c.p.m.PropertiesMigrationListener - 
+The use of configuration keys that are no longer supported was found in the environment:
+
+Property source 'class path resource [application-webgoat.properties]':
+	Key: server.forward-headers-strategy
+		Reason: Replacement key 'server.request.header.forwarded.strategy' uses an incompatible target type
+
+
+Please refer to the release notes or reference guide for potential alternatives.
+ 
+2026-12-24T23:50:45.633Z  INFO 3056 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:50:45.660Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.database.base.Schema   : Creating schema "test" ...
+[main] INFO  o.f.c.i.d.b.Schema - Creating schema "test" ... 
+2026-12-24T23:50:45.662Z  INFO 3056 --- [WebGoat] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "test"."flyway_schema_history" ...
+[main] INFO  o.f.c.i.s.JdbcTableSchemaHistory - Creating Schema History table "test"."flyway_schema_history" ... 
+2026-12-24T23:50:45.668Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "test": null
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "test": null 
+2026-12-24T23:50:45.670Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2018.09.26.1 - users"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2018.09.26.1 - users" 
+2026-12-24T23:50:45.674Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.25.1 - jwt"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.25.1 - jwt" 
+2026-12-24T23:50:45.679Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.1 - servers"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.1 - servers" 
+2026-12-24T23:50:45.685Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.2 - users"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.2 - users" 
+2026-12-24T23:50:45.691Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.3 - salaries"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.3 - salaries" 
+2026-12-24T23:50:45.695Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.4 - tan"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.4 - tan" 
+2026-12-24T23:50:45.700Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.5 - challenge assignment"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.5 - challenge assignment" 
+2026-12-24T23:50:45.704Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.6 - user system data"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.6 - user system data" 
+2026-12-24T23:50:45.711Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.09.26.7 - employees"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.09.26.7 - employees" 
+2026-12-24T23:50:45.718Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2019.11.10.1 - introduction"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2019.11.10.1 - introduction" 
+2026-12-24T23:50:45.722Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2021.03.13.8 - grant"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2021.03.13.8 - grant" 
+2026-12-24T23:50:45.726Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2021.11.03.1 - ac"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2021.11.03.1 - ac" 
+2026-12-24T23:50:45.730Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "test" to version "2026.12.08.1 - blind articles"
+[main] INFO  o.f.c.i.c.DbMigrate - Migrating schema "test" to version "2026.12.08.1 - blind articles" 
+2026-12-24T23:50:45.732Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 13 migrations to schema "test", now at version v2026.12.08.1 (execution time 00:00.013s)
+[main] INFO  o.f.c.i.c.DbMigrate - Successfully applied 13 migrations to schema "test", now at version v2026.12.08.1 (execution time 00:00.013s) 
+2026-12-24T23:50:45.742Z  INFO 3056 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:50:45.762Z  INFO 3056 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms 
+2026-12-24T23:50:45.818Z  INFO 3056 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:50:45.842Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 14 migrations (execution time 00:00.007s)
+[main] INFO  o.f.c.i.c.DbValidate - Successfully validated 14 migrations (execution time 00:00.007s) 
+2026-12-24T23:50:45.844Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "test": 2026.12.08.1
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "test": 2026.12.08.1 
+2026-12-24T23:50:45.845Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Schema "test" is up to date. No migration necessary.
+[main] INFO  o.f.c.i.c.DbMigrate - Schema "test" is up to date. No migration necessary. 
+2026-12-24T23:50:45.848Z  INFO 3056 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:50:45.851Z  INFO 3056 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:50:45.913Z  INFO 3056 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:50:45.951Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 14 migrations (execution time 00:00.018s)
+[main] INFO  o.f.c.i.c.DbValidate - Successfully validated 14 migrations (execution time 00:00.018s) 
+2026-12-24T23:50:45.954Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "test": 2026.12.08.1
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "test": 2026.12.08.1 
+2026-12-24T23:50:45.954Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Schema "test" is up to date. No migration necessary.
+[main] INFO  o.f.c.i.c.DbMigrate - Schema "test" is up to date. No migration necessary. 
+2026-12-24T23:50:45.958Z  INFO 3056 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms 
+2026-12-24T23:50:45.960Z  INFO 3056 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms 
+2026-12-24T23:50:45.987Z  INFO 3056 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:50:46.011Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 14 migrations (execution time 00:00.005s)
+[main] INFO  o.f.c.i.c.DbValidate - Successfully validated 14 migrations (execution time 00:00.005s) 
+2026-12-24T23:50:46.013Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "test": 2026.12.08.1
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "test": 2026.12.08.1 
+2026-12-24T23:50:46.013Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Schema "test" is up to date. No migration necessary.
+[main] INFO  o.f.c.i.c.DbMigrate - Schema "test" is up to date. No migration necessary. 
+2026-12-24T23:50:46.016Z  INFO 3056 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:50:46.018Z  INFO 3056 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:50:46.039Z  INFO 3056 --- [WebGoat] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7)
+[main] INFO  o.f.c.FlywayExecutor - Database: jdbc:hsqldb:mem:test (HSQL Database Engine 2.7) 
+2026-12-24T23:50:46.086Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 14 migrations (execution time 00:00.006s)
+[main] INFO  o.f.c.i.c.DbValidate - Successfully validated 14 migrations (execution time 00:00.006s) 
+2026-12-24T23:50:46.089Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "test": 2026.12.08.1
+[main] INFO  o.f.c.i.c.DbMigrate - Current version of schema "test": 2026.12.08.1 
+2026-12-24T23:50:46.089Z  INFO 3056 --- [WebGoat] [           main] o.f.core.internal.command.DbMigrate      : Schema "test" is up to date. No migration necessary.
+[main] INFO  o.f.c.i.c.DbMigrate - Schema "test" is up to date. No migration necessary. 
+2026-12-24T23:50:46.096Z  INFO 3056 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms 
+2026-12-24T23:50:46.099Z  INFO 3056 --- [WebGoat] [           main] o.a.c.c.C.[.[localhost].[/WebGoat]       : Initializing Spring TestDispatcherServlet ''
+[main] INFO  o.a.c.c.C.[.[.[/WebGoat] - Initializing Spring TestDispatcherServlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Initializing Servlet '' 
+[main] INFO  o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms 
+[ERROR] Tests run: 5, Failures: 0, Errors: 2, Skipped: 0, Time elapsed: 9.567 s <<< FAILURE! -- in org.owasp.webgoat.container.tracks.TrackExportNegativeTest
+[ERROR] org.owasp.webgoat.container.tracks.TrackExportNegativeTest.tooLongTitleIsRejected -- Time elapsed: 0.089 s <<< ERROR!
+jakarta.servlet.ServletException: Request processing failed: java.lang.IllegalStateException: org.owasp.webgoat.container.tracks.TrackFile$InvalidTrackFile: too.long
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1009)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:913)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872)
+	at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:131)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$2(FilterChainProxy.java:235)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:491)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:353)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:84)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:131)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:246)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:246)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.oauth2.client.web.OAuth2AuthorizationRequestRedirectFilter.doFilterInternal(OAuth2AuthorizationRequestRedirectFilter.java:195)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:336)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:136)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:136)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.security.test.web.servlet.setup.SecurityMockMvcConfigurer$DelegateFilter.doFilter(SecurityMockMvcConfigurer.java:137)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:199)
+	at org.owasp.webgoat.container.tracks.TrackExportNegativeTest.tooLongTitleIsRejected(TrackExportNegativeTest.java:79)
+Caused by: java.lang.IllegalStateException: org.owasp.webgoat.container.tracks.TrackFile$InvalidTrackFile: too.long
+	at org.owasp.webgoat.container.tracks.TrackAdminController.export(TrackAdminController.java:93)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.proceed(AuthorizationManagerBeforeMethodInterceptor.java:271)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.attemptAuthorization(AuthorizationManagerBeforeMethodInterceptor.java:266)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.invoke(AuthorizationManagerBeforeMethodInterceptor.java:197)
+	at org.springframework.security.config.annotation.method.configuration.DeferringMethodInterceptor.invoke(DeferringMethodInterceptor.java:44)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:738)
+	at org.owasp.webgoat.container.tracks.TrackAdminController$$SpringCGLIB$$0.export(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001)
+	... 81 more
+Caused by: org.owasp.webgoat.container.tracks.TrackFile$InvalidTrackFile: too.long
+	at org.owasp.webgoat.container.tracks.TrackFile.text(TrackFile.java:152)
+	at org.owasp.webgoat.container.tracks.TrackFile.fromFields(TrackFile.java:78)
+	at org.owasp.webgoat.container.tracks.TrackFile.of(TrackFile.java:139)
+	at org.owasp.webgoat.container.tracks.TrackAdminController.export(TrackAdminController.java:84)
+	... 104 more
+
+[ERROR] org.owasp.webgoat.container.tracks.TrackExportNegativeTest.errorDoesNotLeakDetails -- Time elapsed: 0.054 s <<< ERROR!
+jakarta.servlet.ServletException: Request processing failed: java.lang.IllegalStateException: org.owasp.webgoat.container.tracks.TrackFile$InvalidTrackFile: title
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1009)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:913)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:872)
+	at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:131)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$2(FilterChainProxy.java:235)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:491)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:353)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:84)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:131)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:246)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:246)
+	at org.springframework.security.web.authentication.AbstractAuthenticationProcessingFilter.doFilter(AbstractAuthenticationProcessingFilter.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.oauth2.client.web.OAuth2AuthorizationRequestRedirectFilter.doFilterInternal(OAuth2AuthorizationRequestRedirectFilter.java:195)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:230)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:243)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:336)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:140)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:136)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:136)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.security.test.web.servlet.setup.SecurityMockMvcConfigurer$DelegateFilter.doFilter(SecurityMockMvcConfigurer.java:137)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:199)
+	at org.owasp.webgoat.container.tracks.TrackExportNegativeTest.errorDoesNotLeakDetails(TrackExportNegativeTest.java:88)
+Caused by: java.lang.IllegalStateException: org.owasp.webgoat.container.tracks.TrackFile$InvalidTrackFile: title
+	at org.owasp.webgoat.container.tracks.TrackAdminController.export(TrackAdminController.java:93)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:190)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:158)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.proceed(AuthorizationManagerBeforeMethodInterceptor.java:271)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.attemptAuthorization(AuthorizationManagerBeforeMethodInterceptor.java:266)
+	at org.springframework.security.authorization.method.AuthorizationManagerBeforeMethodInterceptor.invoke(AuthorizationManagerBeforeMethodInterceptor.java:197)
+	at org.springframework.security.config.annotation.method.configuration.DeferringMethodInterceptor.invoke(DeferringMethodInterceptor.java:44)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:179)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:738)
+	at org.owasp.webgoat.container.tracks.TrackAdminController$$SpringCGLIB$$0.export(<generated>)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:938)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:857)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1001)
+	... 81 more
+Caused by: org.owasp.webgoat.container.tracks.TrackFile$InvalidTrackFile: title
+	at org.owasp.webgoat.container.tracks.TrackFile.fromFields(TrackFile.java:80)
+	at org.owasp.webgoat.container.tracks.TrackFile.of(TrackFile.java:139)
+	at org.owasp.webgoat.container.tracks.TrackAdminController.export(TrackAdminController.java:84)
+	... 104 more
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Errors: 
+[ERROR]   TrackExportNegativeTest.errorDoesNotLeakDetails:88 » Servlet Request processing failed: java.lang.IllegalStateException: org.owasp.webgoat.container.tracks.TrackFile$InvalidTrackFile: title
+[ERROR]   TrackExportNegativeTest.tooLongTitleIsRejected:79 » Servlet Request processing failed: java.lang.IllegalStateException: org.owasp.webgoat.container.tracks.TrackFile$InvalidTrackFile: too.long
+[INFO] 
+[ERROR] Tests run: 5, Failures: 0, Errors: 2, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  18.805 s
+[INFO] Finished at: 2026-12-24T23:50:46Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.7.0:test (default-test) on project webgoat: 
+[ERROR] 
+[ERROR] See /home/runner/work/WebGoat/WebGoat/target/surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

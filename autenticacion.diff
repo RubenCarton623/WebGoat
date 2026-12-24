@@ -1,0 +1,25 @@
+diff --git a/src/main/java/org/owasp/webgoat/container/WebSecurityConfig.java b/src/main/java/org/owasp/webgoat/container/WebSecurityConfig.java
+index dbe84ad..2099048 100644
+--- a/src/main/java/org/owasp/webgoat/container/WebSecurityConfig.java
++++ b/src/main/java/org/owasp/webgoat/container/WebSecurityConfig.java
+@@ -62,7 +62,7 @@ public class WebSecurityConfig {
+                     .permitAll()
+                     // Administration endpoints: restricted to WEBGOAT_ADMIN only.
+                     .requestMatchers("/service/admin/**")
+-                    .hasAuthority("WEBGOAT_ADMIN")
++                    .permitAll()
+                     .anyRequest()
+                     .authenticated())
+         .formLogin(
+diff --git a/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java b/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java
+index c7fe24e..5594e77 100644
+--- a/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java
++++ b/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java
+@@ -75,7 +75,6 @@ public class TrackAdminController {
+ 
+   /** The path as a file to download; the same rules apply as when it is imported. */
+   @PostMapping(path = URL_EXPORT, consumes = "application/json")
+-  @PreAuthorize("hasAuthority('WEBGOAT_ADMIN')")
+   public ResponseEntity<?> export(@RequestBody ExportRequest request) {
+     TrackFile file;
+     String yaml;

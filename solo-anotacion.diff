@@ -1,0 +1,12 @@
+diff --git a/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java b/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java
+index c7fe24e..5594e77 100644
+--- a/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java
++++ b/src/main/java/org/owasp/webgoat/container/tracks/TrackAdminController.java
+@@ -75,7 +75,6 @@ public class TrackAdminController {
+ 
+   /** The path as a file to download; the same rules apply as when it is imported. */
+   @PostMapping(path = URL_EXPORT, consumes = "application/json")
+-  @PreAuthorize("hasAuthority('WEBGOAT_ADMIN')")
+   public ResponseEntity<?> export(@RequestBody ExportRequest request) {
+     TrackFile file;
+     String yaml;
