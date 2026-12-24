@@ -1,0 +1,98 @@
+name: Practica 2
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/java-setup
+      - name: Ejecutar las pruebas con y sin cada control
+        run: |
+          cat > /tmp/mutar.py <<'E'
+          import sys
+          B='src/main/java/org/owasp/webgoat/container/'
+          C,A,T=B+'WebSecurityConfig.java',B+'tracks/TrackAdminController.java',B+'tracks/TrackFile.java'
+          def sub(f,a,b):
+              s=open(f).read(); assert s.count(a)==1,(f,s.count(a)); open(f,'w').write(s.replace(a,b))
+          def pre(): sub(A,'consumes = "application/json")\n  @PreAuthorize("hasAuthority(\'WEBGOAT_ADMIN\')")','consumes = "application/json")')
+          m=sys.argv[1]
+          if m=='autorizacion': sub(C,'.hasAuthority("WEBGOAT_ADMIN")','.authenticated()'); pre()
+          if m=='autenticacion': sub(C,'.hasAuthority("WEBGOAT_ADMIN")','.permitAll()'); pre()
+          if m=='solo-anotacion': pre()
+          if m=='validacion': sub(T,'if (line.length() > max) {','if (false) {')
+          if m=='errores': sub(A,'return ResponseEntity.badRequest().body(new ImportError(e.code()));','throw new IllegalStateException(e);')
+          E
+          mkdir -p /tmp/ev
+          for m in original solo-anotacion autorizacion autenticacion validacion errores; do
+            echo "######## $m"
+            python3 /tmp/mutar.py $m
+            git diff > /tmp/ev/$m.diff
+            rm -rf target/surefire-reports
+            mvn --no-transfer-progress test -Dtest=TrackExportNegativeTest > /tmp/ev/$m.log 2>&1 || true
+            grep -E "Tests run|ERROR.*TrackExport|BUILD" /tmp/ev/$m.log || true
+            cp target/surefire-reports/TEST-*.xml /tmp/ev/$m.xml || true
+            git checkout -q src
+          done
+      - name: Publicar resultados
+        run: |
+          cd /tmp/ev && git init -q -b evidencias-pruebas && git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Resultados de las pruebas"
+          git push -qf "https://x-access-token:$TK@github.com/$GITHUB_REPOSITORY" evidencias-pruebas
+        env:
+          TK: ${{ github.token }}
+  zap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/java-setup
+      - run: mvn -q --no-transfer-progress package -DskipTests
+      - name: Arrancar WebGoat en 8080 y ZAP en 8090
+        run: |
+          mkdir -p /tmp/zap && chmod 777 /tmp/zap
+          O=""; for p in java.base/java.lang java.base/java.util java.base/java.lang.reflect java.base/java.text java.desktop/java.beans java.desktop/java.awt.font java.base/sun.nio.ch java.base/java.io; do O="$O --add-opens $p=ALL-UNNAMED"; done
+          nohup java $O -jar target/webgoat-*.jar > /tmp/webgoat.log 2>&1 &
+          docker run -d --name zap --network host -v /tmp/zap:/zap/wrk:rw zaproxy/zap-stable zap.sh -daemon -host 127.0.0.1 -port 8090 -config api.disablekey=true
+          curl -s --retry 60 --retry-delay 3 --retry-all-errors -f http://127.0.0.1:8080/WebGoat/actuator/health > /dev/null && echo "WebGoat listo en 8080"
+          curl -s --retry 60 --retry-delay 3 --retry-all-errors -f http://127.0.0.1:8090/JSON/core/view/version/
+      - name: Navegar WebGoat a traves del proxy
+        run: |
+          pip install -q playwright && playwright install --with-deps chromium > /dev/null
+          cat > /tmp/navegar.py <<'E'
+          import json, time, urllib.parse, urllib.request
+          from playwright.sync_api import sync_playwright
+          Z='http://127.0.0.1:8090/JSON/'; G='http://127.0.0.1:8080/WebGoat/'; D='/tmp/zap/'
+          def api(p,**q):
+              return json.load(urllib.request.urlopen(Z+p+'/?'+urllib.parse.urlencode(q),timeout=120))
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(proxy={'server':'http://127.0.0.1:8090','bypass':'<-loopback>'})
+              p=b.new_page(viewport={'width':1280,'height':800})
+              def ver(u,n=None):
+                  p.goto(G+u); p.wait_for_timeout(2500)
+                  if n: p.screenshot(path=D+n)
+                  print(p.url)
+              ver('login','nav-login.png')
+              p.fill('[name=username]','webgoat-user'); p.fill('[name=password]','webgoat')
+              p.click('button[type=submit]'); p.wait_for_timeout(4000)
+              p.screenshot(path=D+'nav-inicio.png'); print(p.url)
+              for i,l in enumerate(['WebGoatIntroduction','HttpBasics','SqlInjection','CrossSiteScripting','SpoofCookie','JWT','CSRF','PathTraversal','XXE']):
+                  ver('start.mvc#lesson/'+l,'nav-leccion.png' if l=='SqlInjection' else None)
+              ver('start.mvc#lesson/HttpBasics/1')
+              ver('mail'); ver('registration')
+              b.close()
+          while int(api('pscan/view/recordsToScan')['recordsToScan']): time.sleep(1)
+          json.dump({'alertas':api('core/view/alerts',baseurl='http://127.0.0.1:8080')['alerts'],'urls':api('core/view/urls')['urls'],'version':api('core/view/version'),'activos':api('ascan/view/scans')},open(D+'alertas.json','w'),indent=1)
+          print(api('reports/action/generate',title='Informe de ZAP - WebGoat',template='traditional-html',reportDir='/zap/wrk',reportFileName='zap-informe.html',sites='http://127.0.0.1:8080'))
+          with sync_playwright() as pw:
+              b=pw.chromium.launch(); p=b.new_page(viewport={'width':1200,'height':900})
+              p.goto('file:///tmp/zap/zap-informe.html'); p.screenshot(path=D+'informe-resumen.png'); b.close()
+          E
+          python3 /tmp/navegar.py
+      - name: Publicar resultados
+        run: |
+          mkdir /tmp/ez && cp /tmp/zap/*.png /tmp/zap/*.html /tmp/zap/*.json /tmp/ez/ && cd /tmp/ez
+          git init -q -b evidencias-zap && git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Informe de ZAP"
+          git push -qf "https://x-access-token:$TK@github.com/$GITHUB_REPOSITORY" evidencias-zap
+        env:
+          TK: ${{ github.token }}
