@@ -1,0 +1,32 @@
+name: Snyk
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Commit o rama que se analiza
+        default: main
+permissions:
+  contents: read
+jobs:
+  snyk:
+    runs-on: ubuntu-latest
+    env:
+      SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.ref }}
+      - uses: ./.github/actions/java-setup
+      - run: npm install -g snyk
+      - name: Descargar dependencias
+        run: mvn -q --no-transfer-progress dependency:resolve
+      - name: snyk test
+        run: snyk test --json-file-output="$RUNNER_TEMP/oss.json"
+        continue-on-error: true
+      - name: snyk code test
+        run: snyk code test --sarif-file-output="$RUNNER_TEMP/code.sarif"
+        continue-on-error: true
+      - name: Resumen por regla
+        run: |
+          jq -r '.runs[].results[] | [.ruleId, .level, .locations[0].physicalLocation.artifactLocation.uri, .locations[0].physicalLocation.region.startLine] | @tsv' "$RUNNER_TEMP/code.sarif" | sort
+          jq -r '[.vulnerabilities[] | {id, severity, title, p: (.packageName + "@" + .version)}] | unique[] | [.severity, .id, .title, .p] | @tsv' "$RUNNER_TEMP/oss.json"
